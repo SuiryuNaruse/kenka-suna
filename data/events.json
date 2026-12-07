@@ -1,0 +1,29 @@
+{
+  "actors": [
+    {
+      "facing": 1,
+      "id": "middle_man",
+      "label": "スーツ姿の中年男性",
+      "mood": "不満げ",
+      "note": "女性にしつこく声をかけ、若い男性に注意された",
+      "tempo": "slow",
+      "x": 1470,
+      "y": 440
+    },
+    {
+      "facing": -1,
+      "id": "young_man",
+      "label": "若い男性",
+      "mood": "興奮している",
+      "note": "中年男性を注意したことが発端",
+      "tempo": "fast",
+      "x": 1560,
+      "y": 440
+    }
+  ],
+  "id": "prototype01",
+  "note": "M1時点では場面と移動のみ。会話・知覚・行動・終了はM2以降。このファイルはゲーム本体と分離した事件データ。",
+  "scene": "station_front_night",
+  "startTime": "21:30:00",
+  "title": "夜の駅前での口論"
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>ケンカすな！ — プロトタイプ01（M0/M1）</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="game"></canvas>
+  <div id="hud">
+    <div id="clock-box">
+      <span id="clock-label">ゲーム内時刻</span>
+      <span id="clock">21:30:00</span>
+    </div>
+    <div id="hint">地面をタップ：歩く ／ ダブルタップ：走る</div>
+    <div id="version">ケンカすな！ プロトタイプ01 — M0/M1</div>
+  </div>
+  <div id="load-error" hidden>事件データを読み込めませんでした。ローカルサーバーで開いてください（README参照）。</div>
+</div>
+<script src="js/config.js"></script>
+<script src="js/clock.js"></script>
+<script src="js/player.js"></script>
+<script src="js/pedestrians.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
